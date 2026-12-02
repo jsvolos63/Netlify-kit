@@ -43,7 +43,7 @@
     "kit-pins:bump": "jfs-bump-kit-pins"
   },
   "dependencies": {
-    "@jfs/vendor-cli": "github:jsvolos63/vendor-cli#df716ce2579aadc773215f87a184f2636283088d"
+    "@jfs/vendor-cli": "github:jsvolos63/vendor-cli#f71f1713e7adafd83598d153e93d6e58cfa6375f"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
